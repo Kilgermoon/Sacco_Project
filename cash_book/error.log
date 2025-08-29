@@ -1,0 +1,97 @@
+[03-Apr-2025 22:57:17 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\cash_book\index.php:67
+Stack trace:
+#0 C:\xampp\htdocs\cash_book\index.php(67): mysqli_stmt->bind_param('sddddddddddddid...', 'King', 900.0, 900.0, 900.0, 900.0, 900.0, 900.0, 900.0, 900.0, 900.0, 900.0, 900.0, 3600.0, 60000.0, 18, 900.0, 16200.0, 3240.0, 9540.0)
+#1 {main}
+  thrown in C:\xampp\htdocs\cash_book\index.php on line 67
+[03-Apr-2025 23:35:51 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\cash_book\index.php:148
+Stack trace:
+#0 C:\xampp\htdocs\cash_book\index.php(148): mysqli_stmt->bind_param('dddd', 80.0, 80.0, 80.0, 80.0, 320.0)
+#1 {main}
+  thrown in C:\xampp\htdocs\cash_book\index.php on line 148
+[03-Apr-2025 23:42:07 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\cash_book\index.php:148
+Stack trace:
+#0 C:\xampp\htdocs\cash_book\index.php(148): mysqli_stmt->bind_param('dddd', 80.0, 80.0, 80.0, 80.0, 320.0)
+#1 {main}
+  thrown in C:\xampp\htdocs\cash_book\index.php on line 148
+[04-Apr-2025 08:17:45 Europe/Berlin] PHP Warning:  Undefined array key "details" in C:\xampp\htdocs\cash_book\index.php on line 685
+[04-Apr-2025 08:17:45 Europe/Berlin] PHP Warning:  Undefined array key "details" in C:\xampp\htdocs\cash_book\index.php on line 685
+[04-Apr-2025 08:18:18 Europe/Berlin] Transaction Form III Error: Unknown column 'details' in 'field list'
+[04-Apr-2025 08:37:21 Europe/Berlin] CMPB POST Data: Array
+(
+    [id] => 
+    [details] => Fun
+    [cash] => 9000
+    [mpesa] => 9000
+    [bpaybill] => 9000
+    [bank] => 9000
+    [cmpb_total] => 36000.00
+    [submit_cmpb] => true
+)
+
+[03-May-2025 09:13:43 Europe/Berlin] CMPB POST Data: Array
+(
+    [id] => 
+    [details] => asfgh
+    [cash] => 2345
+    [mpesa] => 3456
+    [bpaybill] => 3456
+    [bank] => 2345
+    [cmpb_total] => 11602.00
+    [submit_cmpb] => true
+)
+
+[03-May-2025 09:35:52 Europe/Berlin] CMPB POST Data: Array
+(
+    [id] => 
+    [details] => 1234
+    [cash] => 1234
+    [mpesa] => 1234
+    [bpaybill] => 1234
+    [bank] => 123
+    [cmpb_total] => 3825.00
+    [submit_cmpb] => true
+)
+
+[03-May-2025 09:39:06 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\cash_book\index.php:102
+Stack trace:
+#0 C:\xampp\htdocs\cash_book\index.php(102): mysqli_stmt->bind_param('ssidddddddi', '2025-05-03', 'Rampage', 1233, 234.0, 234.0, 234.0, -234.0, 0.0, -234.0, 263)
+#1 {main}
+  thrown in C:\xampp\htdocs\cash_book\index.php on line 102
+[03-May-2025 09:39:37 Europe/Berlin] CMPB POST Data: Array
+(
+    [id] => 
+    [details] => Rat
+    [cash] => 567
+    [mpesa] => 4567
+    [bpaybill] => 4567
+    [bank] => 5678
+    [cmpb_total] => 15379.00
+    [submit_cmpb] => true
+)
+
+[03-May-2025 09:42:33 Europe/Berlin] CMPB POST Data: Array
+(
+    [id] => 
+    [details] => Tugen
+    [cash] => 345
+    [mpesa] => 3456
+    [bpaybill] => 3456
+    [bank] => 456
+    [cmpb_total] => 7713.00
+    [submit_cmpb] => true
+)
+
+[07-May-2025 11:47:32 Europe/Berlin] Main Block Error: Table 'cashbook.impromptu_payments' doesn't exist
+[07-May-2025 11:50:43 Europe/Berlin] Main Block Error: Table 'cashbook.impromptu_payments' doesn't exist
+[07-May-2025 12:49:13 Europe/Berlin] CMPB POST Data: Array
+(
+    [id] => 
+    [details] => 890
+    [cash] => 890
+    [mpesa] => 890
+    [bpaybill] => 890
+    [bank] => 
+    [cmpb_total] => 2670.00
+    [submit_cmpb] => true
+)
+
